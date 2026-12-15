@@ -1,33 +1,154 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" herf="style.css">
-        <title>Matthew Vera | Web Portfolio</title>
-    </head>
-    <body>
-        <header>
-            <h1>Matthew Vera</h1>
-            <p>COSW 20 Web Development Portfolio</p>
-        </header>
-        <main>
-        <h2>Website Projects</h2>
-            <ul>
-                <li><a href="web-project-1/index.html" target="_blank">Web Project 1: Rivals Survey</a>- In this project I learned how to create a survey using the dropdown element.</li>
-                <li><a href="web-project-2/index.html" target="_blank">Web Project 2: Blackjack</a>- In this project I learned how to build a page on how to play Blackjack and how you win said game.</li>
-                <li><a href="web-project-3/index.html" target="_blank">Web Project 3: Book Inventory App</a>- In this project I learned how to build a book inventory app using CSS attribute selectors and linear gradients.</li>
-                <li><a href="web-project-4/index.html" target="_blank">Web Project 4: Power Apps Documentation</a>- In this project I learned how to create a technical documentation page on Microsoft Power Apps.</li>
-                <li><a href="web-project-5/index.html" target="_blank">Web Project 5: JBL</a>- In this project I learned how to build a product landing page showing JBL products using all the things learned through the semester.</li>
-            </ul>
-        <h2>Lab Activites</h2>
-            <ul>
-                <li><a href="lab-1/index.html" target="_blank">Lab 1: Checkmate</a>- In this lab activity I learned how to use the HTML and CSS elements to use for the lyrics of the song I picked.</li>
-                <li><a href="lab-2/index.html" target="_blank">Lab 2: Flex Burgers</a>- In this lab activity I learned how to make a nice looking fast food restaurant single page website.</li>
-                <li><a href="lab-3/index.html" target="_blank">Lab 3: Paused</a>- In this lab activity I learned how to build a pause menu featuring a toggle to turn on/off settings.</li>
-                <li><a href="lab-4/index.html" target="_blank">Lab 4: California</a>- In this lab activity I learned how to adjust the layout for the California road trip without touching the HTML.</li>
-            </ul>
-        </main>
-    </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Kablammo&display=swap" rel="stylesheet">
+
+    <title>Matthew Vera | Web Portfolio</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Matthew Vera</h1>
+        <p>COSW 20 Web Development Portfolio</p>
+
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#projects">Projects</a>
+            <a href="#labs">Lab Activities</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! My name is Matthew Vera, and this is my web
+                development portfolio for COSW 20. Throughout this
+                course, I learned how to use HTML and CSS to create
+                websites, organize content, and design different
+                types of web pages. This portfolio showcases the
+                projects and lab activities I completed during the semester.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>Website Projects</h2>
+            <p>Projects open in a new tab.</p>
+
+            <div class="card-container">
+
+                <article class="card">
+                    <h3>Web Project 1: Rivals Survey</h3>
+                    <p>
+                        In this project I learned how to create a
+                        survey using the dropdown element.
+                    </p>
+                    <a href="web-project-1/index.html" target="_blank" rel="noopener">View Project</a>
+                </article>
+
+                <article class="card">
+                    <h3>Web Project 2: Blackjack</h3>
+                    <p>
+                        In this project I learned how to build a page
+                        on how to play Blackjack and how you win said game.
+                    </p>
+                    <a href="web-project-2/index.html" target="_blank" rel="noopener">View Project</a>
+                </article>
+
+                <article class="card">
+                    <h3>Web Project 3: Book Inventory App</h3>
+                    <p>
+                        In this project I learned how to build a book
+                        inventory app using CSS attribute selectors
+                        and linear gradients.
+                    </p>
+                    <a href="web-project-3/index.html" target="_blank" rel="noopener">View Project</a>
+                </article>
+
+                <article class="card">
+                    <h3>Web Project 4: Power Apps Documentation</h3>
+                    <p>
+                        In this project I learned how to create a
+                        technical documentation page on Microsoft Power Apps.
+                    </p>
+                    <a href="web-project-4/index.html" target="_blank" rel="noopener">View Project</a>
+                </article>
+
+                <article class="card">
+                    <h3>Web Project 5: JBL</h3>
+                    <p>
+                        In this project I learned how to build a product
+                        landing page showing JBL products using all the
+                        things learned through the semester.
+                    </p>
+                    <a href="web-project-5/index.html" target="_blank" rel="noopener">View Project</a>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="labs">
+            <h2>Lab Activities</h2>
+
+            <div class="card-container">
+
+                <article class="card">
+                    <h3>Lab 1: Checkmate</h3>
+                    <p>
+                        In this lab activity I learned how to use the
+                        HTML and CSS elements to use for the lyrics
+                        of the song I picked.
+                    </p>
+                    <a href="lab-1/index.html" target="_blank" rel="noopener">View Lab</a>
+                </article>
+
+                <article class="card">
+                    <h3>Lab 2: Flex Burgers</h3>
+                    <p>
+                        In this lab activity I learned how to make a
+                        nice looking fast food restaurant single page website.
+                    </p>
+                    <a href="lab-2/index.html" target="_blank" rel="noopener">View Lab</a>
+                </article>
+
+                <article class="card">
+                    <h3>Lab 3: Paused</h3>
+                    <p>
+                        In this lab activity I learned how to build a
+                        pause menu featuring a toggle to turn on/off settings.
+                    </p>
+                    <a href="lab-3/index.html" target="_blank" rel="noopener">View Lab</a>
+                </article>
+
+                <article class="card">
+                    <h3>Lab 4: California</h3>
+                    <p>
+                        In this lab activity I learned how to adjust
+                        the layout for the California road trip without
+                        touching the HTML.
+                    </p>
+                    <a href="lab-4/index.html" target="_blank" rel="noopener">View Lab</a>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Matthew Vera | COSW 20 Web Development</p>
+        <a href="#top">Back to Top</a>
+    </footer>
+
+</body>
 </html>
