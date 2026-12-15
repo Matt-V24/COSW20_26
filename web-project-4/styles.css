@@ -1,0 +1,164 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Anta", sans-serif;
+  line-height: 1.7;
+  color: #29243b;
+  background-color: #f5f3fa;
+}
+
+/* Navigation Sidebar */
+
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 270px;
+  height: 100vh;
+  background-color: #17152d;
+  overflow-y: auto;
+  border-right: 4px solid #7427c9;
+  font-family: "Permanent Marker", cursive;
+}
+
+#navbar header {
+  color: white;
+  font-size: 1.4rem;
+  font-weight: bold;
+  padding: 25px 20px;
+  border-bottom: 1px solid #403957;
+}
+
+#navbar ul {
+  list-style: none;
+}
+
+#navbar li {
+  border-bottom: 1px solid #403957;
+}
+
+.nav-link {
+  display: block;
+  padding: 14px 20px;
+  text-decoration: none;
+  color: #d8d1e9;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  background-color: #7427c9;
+  color: white;
+  padding-left: 27px;
+}
+
+/* Main Documentation */
+
+#main-doc {
+  margin-left: 270px;
+  padding: 35px;
+  max-width: 1250px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+.main-section {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #ded8eb;
+  border-left: 5px solid #7427c9;
+  box-shadow: 0 4px 12px rgba(40, 25, 70, 0.06);
+}
+
+.main-section header {
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: #7427c9;
+  margin-bottom: 18px;
+}
+
+.main-section p {
+  margin-bottom: 15px;
+}
+
+.main-section ul {
+  margin: 15px 0 10px 25px;
+}
+
+.main-section li {
+  margin-bottom: 8px;
+}
+
+/* Code Examples */
+
+code {
+  display: block;
+  background-color: #eee8f8;
+  color: #52208d;
+  border-left: 4px solid #2864c7;
+  padding: 14px;
+  margin: 18px 0;
+  border-radius: 5px;
+  font-family: Consolas, monospace;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+p code,
+li code {
+  display: inline;
+  padding: 3px 6px;
+  margin: 0;
+  border-left: none;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  #navbar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    border-right: none;
+    border-bottom: 4px solid #7427c9;
+  }
+
+  #navbar header {
+    text-align: center;
+  }
+
+  #navbar ul {
+    max-height: 160px;
+    overflow-y: auto;
+  }
+
+  #main-doc {
+    margin-left: 0;
+    padding: 18px;
+  }
+
+  .main-section {
+    padding: 22px;
+  }
+
+  .main-section header {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #main-doc {
+    padding: 12px;
+  }
+
+  .main-section {
+    padding: 18px;
+  }
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Marvel Rivals</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+    <h1 id="title">Marvel Rivals</h1>
+    </header>
+    <main>
+      <img src="Rivals.png" alt="Marvel Rivals and a some of the playable characters">
+    <p id="description">
+      Please complete this survey to test your knowledge on the hero shooter
+      Marvel Rivals.
+    </p>
+    <form method="post" action="" id="survey-form"
+      <p>
+      <label for="name" id="name-label"> First and Last Name</label>
+      <input placeholder="Enter your first name and last name" type="text" id="name" required /> 
+      </p>
+      <p>
+      <label for="email" id="email-label"> Email Address</label>
+      <input placeholder="Enter a valid email address" type="email" id="email" required />
+      </p>
+      <p>
+      <label for="number" id="number-label"> Age</label>
+      <input placeholder="Enter your age 13-105" type="number" id="number" min="13" max="105" />
+      </p>
+      <p>
+      <label for="dropdown">What is your current rank</label>
+      <select id="dropdown" name="rank">
+        <option value="rank">Rank</option>
+        <option value="bronze">Bronze</option>
+        <option value="silver">Silver</option>
+        <option value="gold">Gold</option>
+        <option value="platnium">Platnium</option>
+        <option value="diamond">Diamond</option>
+        <option value="grandmaster">Grandmaster</option>
+        <option value="celestial">Celestial</option>
+        <option value="eternity">Eternity</option>
+        <option value="one above all">One Above All</option>
+      </select>
+    </p>  
+    <p>
+      How many hours have you playted Marvel Rivals?<br />
+      <input type="radio" id="10 or less" name="hours" value="10 or less">
+      <label for="10 or less">10 or less</label><br>
+      <input type="radio" id="11-50" name="hours" value="11-50">
+      <label for="11-50">11-50</label><br>
+      <input type="radio" id="51 or more" name="hours" value="51 or more">
+      <label for="51 or more">51 or more</label>
+    </p>
+    <p>
+      What game modes do you like playing?<br />
+      <input type="checkbox" id="mode1" name="mode1" value="QuickPlay">
+      <label for="mode1"> QuickPlay</label><br>
+      <input type="checkbox" id="mode2" name="mode2" value="Competetive">
+      <label for="mode2"> Competetive</label><br>
+      <input type="checkbox" id="mode3" name="mode3" value="Doom Match">
+      <label for="mode3"> Doom Match</label><br>
+      <input type="checkbox" id="mode4" name="mode4" value="18V18">
+      <label for="mode4"> 18V18</label>
+    </p>
+    <p> Any other comments?<br /><textarea></textarea></p>
+    <p><input id="submit" type="submit" /></p>
+  </form>
+    </main>
+    <footer>
+      <p>Matthew V. Sept 2026 COSW 20 Web Project 1</p>
+    </footer>
+  </body>
+</html>

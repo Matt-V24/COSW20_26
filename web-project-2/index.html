@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blackjack Table</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Limelight&family=Story+Script&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <h1>Blackjack</h1>
+    <p>Beat the dealer. Get as close to 21 as possible!</p>
+  </header>
+
+  <main>
+    <section class="instructions">
+      <h2>How to Play</h2>
+      <p>
+        Blackjack is a card game where you try to get a hand
+        total closer to 21 than the dealer without going over.
+      </p>
+      <ul>
+        <li>Number cards are worth their number.</li>
+        <li>Jacks, Queens, and Kings are worth 10.</li>
+        <li>Aces are worth 1 or 11.</li>
+        <li>Going over 21 means you bust.</li>
+      </ul>
+    </section>
+
+    <section class="game">
+      <h2>Your Cards</h2>
+
+      <div id="playing-cards">
+
+        <!-- Ace of Hearts: 1 suit symbol -->
+        <div class="card red">
+          <div class="top">
+            <span>A</span>
+            <span>♥</span>
+          </div>
+
+          <div class="middle">♥</div>
+
+          <div class="bottom">
+            <span>A</span>
+            <span>♥</span>
+          </div>
+        </div>
+
+        <!-- Four of Spades: 4 suit symbols -->
+        <div class="card black">
+          <div class="top">
+            <span>4</span>
+            <span>♠</span>
+          </div>
+
+          <div class="middle four">
+            <span>♠</span>
+            <span>♠</span>
+            <span>♠</span>
+            <span>♠</span>
+          </div>
+
+          <div class="bottom">
+            <span>4</span>
+            <span>♠</span>
+          </div>
+        </div>
+
+        <!-- Six of Hearts: 6 suit symbols -->
+        <div class="card red">
+          <div class="top">
+            <span>6</span>
+            <span>♥</span>
+          </div>
+
+          <div class="middle six">
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+          </div>
+
+          <div class="bottom">
+            <span>6</span>
+            <span>♥</span>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="score">Your hand: 21 points!</p>
+
+      <h2>Blackjack Table</h2>
+
+      <img
+        class="table-image"
+        src="blackjack.jpg"
+        alt="Playing cards and poker chips on a green Blackjack table"
+      >
+    </section>
+  </main>
+
+  <footer>
+    <p>Place your bets and enjoy the game!</p>
+  </footer>
+</body>
+</html>

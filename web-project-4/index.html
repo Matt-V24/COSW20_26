@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microsoft Power Apps Documentation</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anta&family=Permanent+Marker&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav id="navbar">
+    <header>Power Apps Documentation</header>
+    <ul>
+      <li><a class="nav-link" href="#Introduction">Introduction</a></li>
+      <li><a class="nav-link" href="#Getting_Started">Getting Started</a></li>
+      <li><a class="nav-link" href="#Creating_Apps">Creating Apps</a></li>
+      <li><a class="nav-link" href="#Working_With_Data">Working With Data</a></li>
+      <li><a class="nav-link" href="#Power_Automate_Integration">Power Automate Integration</a></li>
+      <li><a class="nav-link" href="#Sharing_and_Publishing">Sharing and Publishing</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-doc">
+
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+
+      <p>
+        Microsoft Power Apps is a low-code development platform that allows users to create custom business applications without needing extensive programming experience.
+      </p>
+
+      <p>
+        Businesses and individuals can use Power Apps to build applications that help organize information, automate tasks, and improve everyday workflows.
+      </p>
+
+      <code>Power Apps = Apps + Data + Automation</code>
+
+      <ul>
+        <li>Build applications with little or no traditional coding.</li>
+        <li>Connect applications to different data sources.</li>
+        <li>Create solutions for businesses, schools, and organizations.</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Getting_Started">
+      <header>Getting Started</header>
+
+      <p>
+        To begin using Power Apps, users need access to the Microsoft Power Apps platform and an appropriate Microsoft account or organizational license.
+      </p>
+
+      <p>
+        After signing in, users can explore templates, create applications, and choose the type of project they want to build.
+      </p>
+
+      <code>https://make.powerapps.com</code>
+
+      <ul>
+        <li>Sign in with your Microsoft account.</li>
+        <li>Open the Power Apps home page.</li>
+        <li>Choose Create to start a new application.</li>
+        <li>Select an app type that fits your project.</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Creating_Apps">
+      <header>Creating Apps</header>
+
+      <p>
+        Power Apps allows users to create canvas apps and model-driven apps. Canvas apps provide freedom to design the screen layout, while model-driven apps use data and predefined components to organize the application.
+      </p>
+
+      <p>
+        Canvas apps include controls such as buttons, labels, text inputs, and galleries. These controls can be customized to create an interactive experience.
+      </p>
+
+      <code>Navigate(HomeScreen, ScreenTransition.Fade)</code>
+
+      <ul>
+        <li>Canvas apps allow custom screen layouts.</li>
+        <li>Model-driven apps are organized around business data.</li>
+        <li>Buttons can perform actions when selected.</li>
+        <li>Controls can be customized through the properties panel.</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Working_With_Data">
+      <header>Working With Data</header>
+
+      <p>
+        Power Apps can connect to different data sources to store, retrieve, and display information. These connections allow applications to work with information that users already have.
+      </p>
+
+      <p>
+        Common data sources include Microsoft Excel, SharePoint, Dataverse, and SQL Server. Dataverse is a Microsoft service designed to securely store and manage business data.
+      </p>
+
+      <code>Filter(Employees, Department = "Sales")</code>
+
+      <ul>
+        <li>Connect apps to Microsoft Dataverse.</li>
+        <li>Use SharePoint lists to organize information.</li>
+        <li>Display records using galleries and forms.</li>
+        <li>Filter information to find specific records.</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Power_Automate_Integration">
+      <header>Power Automate Integration</header>
+
+      <p>
+        Microsoft Power Automate works alongside Power Apps to automate repetitive tasks and create workflows. This integration can help businesses save time and reduce manual work.
+      </p>
+
+      <p>
+        For example, an application can trigger a flow when a user submits a form. The flow could send an email notification or update information in another system.
+      </p>
+
+      <code>MyFlow.Run(TextInput1.Text)</code>
+
+      <ul>
+        <li>Send automatic email notifications.</li>
+        <li>Update records when information changes.</li>
+        <li>Create approval processes for requests.</li>
+        <li>Connect applications to automated workflows.</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Sharing_and_Publishing">
+      <header>Sharing and Publishing</header>
+
+      <p>
+        After creating an application, users can save, publish, and share it with other people. Sharing allows teams to access the same application and use it for their daily activities.
+      </p>
+
+      <p>
+        Before sharing an application, creators should check that the correct permissions and data connections are available to the intended users.
+      </p>
+
+      <code>File → Save → Publish</code>
+
+      <ul>
+        <li>Save changes made to the application.</li>
+        <li>Publish the latest version for users.</li>
+        <li>Share the app with authorized individuals or groups.</li>
+        <li>Review permissions and access settings.</li>
+      </ul>
+    </section>
+
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Coiny&family=Kranky&display=swap");
+
+* {
+  font-family: "Kranky", serif;
+}
+
+body {
+  margin-right: 10%;
+  margin-left: 10%;
+  background-color: #c7ccdb;
+}
+
+h1 {
+  text-align: center;
+  font-family: "Coiny", system-ui;
+  color: #3777ff;
+}
+
+img {
+  width: 100%;
+  max-width: 100%;
+}
+
+footer {
+  text-align: center;
+  color: #3777ff;
+}

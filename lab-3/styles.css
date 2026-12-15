@@ -1,0 +1,312 @@
+@charset "UTF-8";
+/* Lab 5: Pause Menu (starter) */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Fascinate Inline", system-ui;
+  line-height: 1.5;
+  color: #070707;
+  background-color: #27f5fc;
+}
+h1,
+h2,
+.game {
+  font-family: "Press Start 2P", monospace;
+  font-weight: 400;
+}
+.screen {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+.pause-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+.game {
+  margin: 0 0 12px;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #000000;
+}
+h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+h2 {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #000000;
+}
+
+/* Task 1: the pause screen layout */
+
+.pause-body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.menu {
+  flex: 1 1 220px;
+}
+
+main {
+  flex: 3 1 420px;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0;
+  margin: 0;
+}
+
+.panel {
+  background-color: #ff63be;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+/* Task 2: menu states (hover, focus-visible, active) */
+.menu a {
+  position: relative;
+  display: block;
+  padding: 12px 16px 12px 40px;
+  color: #f5f3ec;
+  text-decoration: none;
+  background-color: #ff63be;
+  border: 2px solid #2c2c44;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+  color: #ffffff;
+  background-color: #811cda;
+  border-color: #dcbfef;
+}
+
+.menu a:focus-visible {
+  outline: 3px solid #f2e394;
+  outline-offset: 3px;
+}
+
+.menu a:active {
+  background-color: #201842;
+}
+/* Task 3: the cursor arrow (::before) */
+
+.menu a::before {
+  content: "▶";
+  position: absolute;
+  left: 14px;
+  color: #f2e394;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.menu a:hover::before,
+.menu a:focus-visible::before,
+.menu a:[aria-current="true"];
+
+/* Task 4: the selected item (attribute selector) */
+
+.menu a[aria-current="true"] {
+  border-color: #f2e394;
+}
+
+.menu a[aria-current="true"]::before {
+  opacity: 1;
+}
+
+/* Task 5: the panel you jumped to (:target) */
+
+.panel:target {
+  border-color: #f2e394;
+  box-shadow: 0 0 0 4px rgb(242 227 148 / 0.25);
+}
+
+.panel:target {
+  content: "▶";
+}
+
+/* Task 6: selecting by position */
+
+.inventory {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.inventory th,
+.inventory td {
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.inventory th {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f2e394;
+  border-bottom: 2px solid #f2e394;
+}
+
+.inventory tbody tr:nth-child(even) {
+  background-color: #ff63be;
+}
+
+.inventorytd: first-child {
+  font-weight: 700;
+}
+
+.inventory th:nth-child(2),
+.inventory td:nth-child(2) {
+  text-align: right;
+}
+
+.checkpoints {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.checkpoints li {
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  border: 2px solid #2c2c44;
+  border-radius: 20px;
+}
+
+.checkpoints li:nth-child(-n+2) {
+  background-color: #7fffd4;
+  color: #000000;
+}
+
+.checkpoints li:nth-child(-n+2)::after {
+  content: " ✓";
+}
+
+.checkpoints li:nth-child(3)::after {
+  content: "◀ you";
+  color: #f2e394;
+}
+
+.checkpoints li:last-child {
+  border-style: dashed;
+}
+/* Task 7: settings toggles (:checked, :disabled, ::before, ::after) */
+
+.toggle {
+  position: relative;
+  margin-bottom: 14px;
+}
+
+.toggle input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.toggle label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 28px;
+  padding-left: 64px;
+  cursor: pointer;
+}
+
+.toggle label::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 48px;
+  height: 26px;
+  margin-top: -13px;
+  background-color: #2c2c44;
+  border: 2px solid #8f91a1;
+  border-radius: 13px;
+  transition: background-color: 0.2s ease;
+}
+
+.toggle label::after {
+  content: "✓";
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  margin-top: -8px;
+}
+
+.toggle input:checked + label::before {
+  background-color: #811cda;
+  border-color: #dcbfef;
+}
+
+.toggle input:checked + label::after {
+  transform: translateX(22px);
+}
+
+.toggle input:focus-visible + label::before {
+  outline: 3px solid #f2e394;
+  outline-offset: 2px;
+}
+
+.toggle input:disabled + label {
+  color: #8f91a1;
+  cursor: not-allowed;
+}
+
+input[type="text"] {
+  border: 2px solid #666666;
+}
+
+input[type="text"]:focus {
+  border-color: #ffd900;
+  outline: none;
+}
+
+input[type="text"]:user-invalid {
+  border-color: #ff0000;
+}
+/* Task 8: link states in LoVe HAte order */
+
+.pause-footer {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #b6b8c8;
+}
+
+.pause-footer a:link {
+  color: #66ccff;
+}
+
+.pause-footer a:visited {
+  color: #b388ff;
+}
+
+.pause-footer a:hover {
+  color: #ffd700;
+}
+
+.pause-footer a:active {
+  color: #ff0000;
+}

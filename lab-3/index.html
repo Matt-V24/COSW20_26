@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Paused | Neon Drift</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Fascinate+Inline&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="screen">
+            <header class="pause-header">
+                <p class="game">Mario Kart 8 Deluxe</p>
+                <h1>Paused</h1>
+            </header>
+            <div class="pause-body">
+                <nav class="menu" aria-label="Pause menu">
+                    <ul>
+                        <li><a href="#resume" aria-current="true">Resume</a></li>
+                        <li><a href="#inventory">Equipped</a></li>
+                        <li><a href="#map">Cup</a></li>
+                        <li><a href="#settings">Settings</a></li>
+                        <li><a href="#quit">Quit to title</a></li>
+                    </ul>
+                </nav>
+                <main>
+                    <section id="resume" class="panel">
+                        <h2>Resume</h2>
+                        <p>Race 2 of 4. You have ended in 1st place in both races and currently you have 30 points.</p>
+                    </section>
+                    <section id="inventory" class="panel">
+                        <h2>Equipped</h2>
+                        <table class="inventory">
+                            <thead><tr><th scope="col">Currently Using</th>
+                            <tbody>
+                                <tr><td>Character:</td><td>Princess Peach</td></tr>
+                                <tr><td>Vehicle:</td><td>Teddy Buggy</td></tr>
+                                <tr><td>Wheels:</td><td>Roller</td></tr>
+                                <tr><td>Glider:</td><td>Cloud Glider</td></tr>
+                            </tbody>
+                        </table>
+                    </section>
+                    <section id="map" class="panel">
+                        <h2>Cup</h2>
+                        <ol class="checkpoints">
+                            <li>Madrid Drive (Mario Kart Tour)
+                            </li>
+                            <li>Rosalina's Ice World (Mario Kart 7)
+                            </li>
+                            <li>Bowser's Castle 3 (Super Mario Kart)</li>
+                            <li>Rainbow Road (Mario Kart Wii)</li>
+                            <li>Award Ceremony</li>
+                        </ol>
+                        <p>Two checkpoints cleared. Old Market has a shortcut through the fish stalls if you have a ghost chip.</p>
+                    </section>
+                    <section id="settings" class="panel">
+                        <h2>Settings</h2>
+                        <form class="settings">
+                            <div class="toggle"><input type="checkbox" id="music" checked><label for="music">Music</label></div>
+                            <div class="toggle"><input type="checkbox" id="vibration"><label for="vibration">Controller vibration</label></div>
+                            <div class="toggle"><input type="checkbox" id="subtitles" checked><label for="subtitles">Auto Accelerate</label></div>
+                            <div class="toggle"><input type="checkbox" id="hardcore" disabled><label for="hardcore">Hardcore mode (finish the story to unlock)</label></div>
+                            <div class="field">
+                                <label for="tag">Driver tag</label>
+                                <input type="text" id="tag" required minlength="3" maxlength="12" placeholder="3–12 characters">
+                                <p class="hint">Shown above your car in multiplayer.</p>
+                            </div>
+                        </form>
+                    </section>
+                    <section id="quit" class="panel">
+                        <h2>Quit to title?</h2>
+                        <p>Progress on this lap will be lost.</p>
+                        <div class="actions">
+                            <a href="#resume" class="btn">Keep racing</a>
+                            <button type="button" class="btn" disabled>Save and quit (not available mid-race)</button>
+                        </div>
+                    </section>
+                </main>
+            </div>
+            <footer class="pause-footer">
+                <p>Stuck? Read the <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes">controls guide</a>.</p>
+            </footer>
+        </div>
+    </body>
+</html>

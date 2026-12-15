@@ -1,0 +1,158 @@
+
+/* General page styling */
+
+body {
+  background-color: #171426;
+  color: #f4efff;
+  font-family: "Wallpoet", sans-serif;
+  margin: 0;
+  padding: 25px;
+}
+
+/* Main headings */
+
+h1 {
+  text-align: center;
+  color: #d6b5ff;
+  font-size: 40px;
+  letter-spacing: 2px;
+}
+
+h2 {
+  color: #bda0f5;
+  text-align: center;
+}
+
+/* Introduction section */
+
+header {
+  max-width: 900px;
+  margin: 0 auto 35px;
+}
+
+header section {
+  background-color: #27213b;
+  border: 2px solid #7555a5;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+ul {
+  line-height: 1.8;
+}
+
+/* Table styling */
+
+main {
+  max-width: 1000px;
+  margin: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  color: #211a2e;
+  text-align: center;
+}
+
+caption {
+  color: #e3caff;
+  font-size: 19px;
+  padding: 15px;
+}
+
+th {
+  background-color: #543b78;
+  color: white;
+  padding: 14px;
+}
+
+td {
+  padding: 14px;
+  border: 1px solid #d4c8e3;
+}
+
+/* Reading status row gradients */
+
+tr[class="read"] {
+  background-image: linear-gradient(to right, #b8e6c1, #ffffff);
+}
+
+tr[class="to-read"] {
+  background-image: linear-gradient(to right, #f3d77b, #ffffff);
+}
+
+tr[class="in-progress"] {
+  background-image: linear-gradient(to right, #dcbfef, #ffffff);
+}
+
+/* Status and rating display */
+
+span {
+  display: inline-block;
+}
+
+span[class="status"],
+span[class^="rate"] {
+  height: 1.5em;
+  width: 7em;
+  padding: 2px 6px;
+}
+
+/* To Read status */
+
+tr[class="to-read"] span[class="status"] {
+  border: 2px solid #8a6d00;
+  border-radius: 10px;
+  background-image: linear-gradient(#fff6cc, #f1e49c);
+}
+
+/* Read status */
+
+tr[class="read"] span[class="status"] {
+  border: 2px solid #023a17;
+  border-radius: 10px;
+  background-image: linear-gradient(#a6e8a7, #15d428);
+}
+
+/* In Progress status */
+
+tr[class="in-progress"] span[class="status"] {
+  border: 2px solid #410046;
+  border-radius: 10px;
+  background-image: linear-gradient(#f5caf5, #c87cce);
+}
+
+/* Rating dots */
+
+span[class^="rate"] > span {
+  border: 1px solid #2a1747;
+  border-radius: 50%;
+  margin: 2px;
+  height: 14px;
+  width: 14px;
+  background-color: #ffffff;
+}
+
+/* One-dot rating */
+
+span[class~="one"] > span:first-child {
+  background-image: linear-gradient(#640482, #780776);
+}
+
+/* Two-dot rating */
+
+span[class~="two"] > span:nth-child(-n + 2) {
+  background-image: linear-gradient(#640482, #780776);
+}
+
+/* Three-dot rating */
+
+span[class~="three"] > span {
+  background-image: linear-gradient(#640482, #780776);
+}
