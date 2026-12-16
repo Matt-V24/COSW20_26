@@ -1,19 +1,19 @@
 
 /* Main fonts */
-h1 {
+h1, h2, h3 {
     font-family: "Kablammo", system-ui, sans-serif;
 }
 
 body {
     margin: 0;
-    background-color: #eaf0ff;
-    color: #222b45;
+    background-color: #E8EDF7;
+    color: #1E293B;
     font-family: "Agbalumo", system-ui, sans-serif;
 }
 
 /* Header */
 header {
-    background-color: #172554;
+    background-color: #111827;
     color: white;
     text-align: center;
     padding: 35px 20px;
@@ -33,14 +33,14 @@ nav {
 }
 
 nav a {
-    color: white;
+    color: #FACC15;
     text-decoration: none;
     margin: 0 15px;
 }
 
 nav a:hover,
 nav a:focus {
-    color: #93c5fd;
+    color: white;
     text-decoration: underline;
 }
 
@@ -52,7 +52,7 @@ section {
 }
 
 h2 {
-    color: #1e40af;
+    color: #1e3a8a;
     font-size: 28px;
 }
 
@@ -68,12 +68,13 @@ section p {
 }
 
 .card {
-    background-color: white;
+    background-color: #111111;
+    color: #facc15;
     padding: 22px;
     border-radius: 12px;
-    border: 2px solid #c7d2fe;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    transition: transform 0.2s;
+    border: 2px solid #374151;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .card:hover {
@@ -81,7 +82,7 @@ section p {
 }
 
 .card h3 {
-    color: #1e3a8a;
+    color: #facc15;
 }
 
 .card a {
@@ -99,21 +100,26 @@ section p {
 }
 
 a:focus-visible {
-    outline: 3px solid #f59e0b;
+    outline: 3px solid #facc15;
     outline-offset: 3px;
 }
 
 /* Footer */
 footer {
-    background-color: #172554;
+    background-color: #111827;
     color: white;
     text-align: center;
     padding: 20px;
 }
 
 footer a {
-    color: #93c5fd;
+    color: #facc15;
     text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
 }
 
 /* Phone layout */
