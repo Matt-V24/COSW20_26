@@ -1,11 +1,14 @@
 
 /* Main fonts */
+* {
+    font-family: "Agbalumo", system-ui, sans-serif;
+}
+
 h1 {
-    font-family: "Kablammo", system-ui;
+    font-family: "Kablammo", system-ui, sans-serif;
 }
 
 body {
-    font-family: "Agbalumo", system-ui;
     margin: 0;
     background-color: #eaf0ff;
     color: #222b45;
